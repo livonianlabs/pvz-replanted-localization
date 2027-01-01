@@ -58,6 +58,8 @@ for o in list(ob.values()):
             d=open(p,'rb').read(); t['m_FontData']=type(t['m_FontData'])(d) if isinstance(t['m_FontData'],(bytes,bytearray)) else list(d); o.save_typetree(t); print('font',t['m_Name'],len(d))
     elif o.type.name=='MonoBehaviour':
         t=o.read_typetree()
+        if t['m_Name']=='FNT_MonsterFonts-HouseofTerror SDF':   # old quote glyphs are circles: drop them, the game takes new ones from the font file
+            c=t['m_CharacterTable']; t['m_CharacterTable']=[x for x in c if x['m_Unicode'] not in(171,187)]; quotes=len(c)-len(t['m_CharacterTable']); o.save_typetree(t)
         if 'm_CharacterTable' in t and t['m_Name'].startswith(('FNT','pico')) and t['m_AtlasWidth']==1024:
             tp=t['m_AtlasTextures'][0]['m_PathID']; tx=ob[tp]; q=tx.read_typetree(); old=bytes(q['image data'])
             assert q['m_Width']==q['m_Height']==1024 and len(old)==1024*1024,(t['m_Name'],q['m_Width'],len(old))
@@ -72,6 +74,7 @@ for o in ob.values():
         t=o.read_typetree(); P=t['m_SavedProperties']; te=dict(P['m_TexEnvs']).get('_MainTex')
         if te and te['m_Texture']['m_PathID'] in grown:
             P['m_Floats']=[(k,2048.0 if k in('_TextureWidth','_TextureHeight') else v) for k,v in P['m_Floats']]; o.save_typetree(t); m+=1
+assert quotes==2
 print('atlases',len(grown),'materials',m)
 open(S+'/build/fonts.bundle','wb').write(env.file.save(packer='lz4'))
 # --- catalog

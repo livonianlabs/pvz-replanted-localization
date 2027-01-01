@@ -263,11 +263,11 @@ GENERAL_UI_UPSELL=Реклама
 GENERAL_UI_END_CREDITS=Титры
 SECOND_PLAYER_SELECT_SECOND_PLAYER=Выберите второго игрока
 SECOND_PLAYER_PLAYER_2=Игрок 2
-SECOND_PLAYER_TURN_ON_CONTROLLER=Нажмите <sprite=26>, чтобы войти
+SECOND_PLAYER_TURN_ON_CONTROLLER=Нажмите <sprite=26> для входа
 SECOND_PLAYER_CANCEL=Нажмите <sprite=1> для отмены.
 SECOND_PLAYER_SUCCESS=Игрок 2 с нами!
 SECOND_PLAYER_CONTINUE=Нажмите <sprite=0>, чтобы продолжить.
-SECOND_PLAYER_MOUSE_TURN_ON_CONTROLLER=Нажмите <sprite=0>, чтобы войти
+SECOND_PLAYER_MOUSE_TURN_ON_CONTROLLER=Нажмите <sprite=0> для входа
 SECOND_PLAYER_MOUSE_CANCEL=Нажмите <sprite=1> для отмены
 VS_MODE_PICK_SIDES=Выберите стороны
 VS_MODE_QUICK_PLAY=Быстрая игра

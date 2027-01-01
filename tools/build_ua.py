@@ -48,11 +48,6 @@ print('untranslated',miss)
 for fn in glob.glob(S+'/build/*.ttf'): print(re.split(r'[\\/]',fn)[-1],'lacks',sorted(used-set('\n')-set(map(chr,TTFont(fn).getBestCmap()))))
 open(B+'/loc.bundle','wb').write(env.file.save(packer='lz4'))
 for f in('fonts.bundle','catalog.bin'): shutil.copy(f'{S}/build/{f}',B)
-env=UnityPy.load(B+'/fonts.bundle'); k=0   # old quote glyphs of the title font are circles: drop them, the game takes new ones from the font file
-for o in env.objects:
-    if o.type.name=='MonoBehaviour' and o.peek_name()=='FNT_MonsterFonts-HouseofTerror SDF':
-        t=o.read_typetree(); c=t['m_CharacterTable']; t['m_CharacterTable']=[x for x in c if x['m_Unicode'] not in(171,187)]; k+=len(c)-len(t['m_CharacterTable']); print('font mode',t['m_AtlasPopulationMode']); o.save_typetree(t)
-assert k==2; open(B+'/fonts.bundle','wb').write(env.file.save(packer='lz4'))
 env=UnityPy.load(S+'/bundles/preload.bundle')
 Q={'$CLICK_TO_START_EN':('КЛАЦНІТЬ МИШКОЮ!',['Натисніть <sprite=0>, щоб почати!','ТОРКНІТЬСЯ ЕКРАНА!']),'$LOADING_EN':('ВАНТАЖИМО...',[]),'$SPLASH_UI_PRESSTOSTART_EN':('Натисніть <sprite=0>, щоб почати!',[])}; n=0
 for o in env.objects:
