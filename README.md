@@ -4,6 +4,8 @@
 
 **[⬇ Завантажити / Скачать / Download](../../releases)**: `PvZ_Replanted_UA_Setup_<версія>.exe` (українська) · `PvZ_Replanted_RU_Setup_<версия>.exe` (русский)
 
+Steam: [посібник українською](https://steamcommunity.com/sharedfiles/filedetails/?id=3868082273) · [руководство на русском](https://steamcommunity.com/sharedfiles/filedetails/?id=3868082317)
+
 ---
 
 ## Українська
