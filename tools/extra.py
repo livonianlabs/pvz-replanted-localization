@@ -7,12 +7,16 @@ X={'CREDITS':('Титры','Титри'),'CREDITS_REPLAY_BUTTON':('ЕЩЁ РАЗ
 'CREDITS_ROLES3':('ДИЗАЙН ИГРЫ\nПРОГРАММИРОВАНИЕ\nГРАФИКА\nМУЗЫКА И ЗВУК\nФОНЫ\nИНТЕРФЕЙС\nТЕКСТЫ','ДИЗАЙН ГРИ\nПРОГРАМУВАННЯ\nГРАФІКА\nМУЗИКА І ЗВУК\nТЛО\nІНТЕРФЕЙС\nТЕКСТИ'),
 'CREDITS_ROLES5':('ДИРЕКТОР СТУДИИ\nГЛАВНЫЙ ТЕСТЕР\nТЕСТИРОВАНИЕ\nДВИЖОК POPCAP\nПРОДАВЕЦ СУРКОВ\nОСОБАЯ БЛАГОДАРНОСТЬ','ДИРЕКТОР СТУДІЇ\nГОЛОВНИЙ ТЕСТЕР\nТЕСТУВАННЯ\nРУШІЙ POPCAP\nПРОДАВЕЦЬ БАБАКІВ\nОКРЕМА ПОДЯКА'),
 'CREDITS_ROLES7':('^ИЗДАНИЕ «ИГРА ГОДА»','^ВИДАННЯ «ГРА РОКУ»'),'CREDITS_ROLES9':('ПРОГРАММИРОВАНИЕ\nГРАФИКА\nПРОДЮСЕР\nТЕХНОМАГИЯ\nТЕСТИРОВАНИЕ','ПРОГРАМУВАННЯ\nГРАФІКА\nПРОДЮСЕР\nТЕХНОМАГІЯ\nТЕСТУВАННЯ'),'CREDITS_ROLES11':('^СПАСИБО ЗА ИГРУ!','^ДЯКУЄМО ЗА ГРУ!'),'CREDITS_TLP20':('Особая благодарность','Окрема подяка'),
-'GENERAL_UI_PAGE':('Стр.','Стор.'),'LEGAL_BUTTON_LEGAL':('Соглашения','Угоди'),'LEGAL_HEADER_UA':('ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ','УГОДА КОРИСТУВАЧА'),'LEGAL_HEADER_PCP':('Конфиденциальность и cookie','Конфіденційність і cookie'),'LEGAL_ACCEPT':('Принять','Прийняти'),'LEGAL_DECLINE':('Отклонить','Відхилити')}
+'GENERAL_UI_PAGE':('Страница <alpha=#00>.','Сторінка <alpha=#00>.'),'LEGAL_BUTTON_LEGAL':('Соглашения','Угоди'),'LEGAL_HEADER_UA':('ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ','УГОДА КОРИСТУВАЧА'),'LEGAL_HEADER_PCP':('Конфиденциальность и cookie','Конфіденційність і cookie'),'LEGAL_ACCEPT':('Принять','Прийняти'),'LEGAL_DECLINE':('Отклонить','Відхилити')}
+FIX=[('Продам все по','Продам всё по'),('Максимальный\nстрайк:','Лучшая\nсерия:'),('Текущий страйк:','Текущая серия:'),('Вы сделали страйков:','Ваша серия:'),('Страйк:','Серия:')] if L=='ru' else []
 env=UnityPy.load(F); n=0
 for o in env.objects:
     if o.type.name=='MonoBehaviour' and o.peek_name()=='PC_Loc_English':
         t=o.read_typetree()
         for x in t['Strings']:
+            for v in [x]+x['Overrides']:
+                for a,b in FIX:
+                    if a in v['Format']: v['Format']=v['Format'].replace(a,b); print('fix',x['Id'],repr(v['Format'][:70]))
             v=X.get(x['Id'].strip('$'))
             if not v: continue
             v=v[k]; v=[v] if isinstance(v,str) else v; assert len(v)==1+len(x['Overrides']),x['Id']; n+=1
