@@ -1,0 +1,8 @@
+*.exe
+*.bundle
+*.bin
+*.patch
+*.ttf
+dist/
+work/
+__pycache__/

@@ -1,0 +1,515 @@
+COB_CANNON_TOOLTIP#0=Нажмите <sprite=0>, чтобы запускать смертельные ядра из кукурузы\n(требуется 2 Зернопульты)
+COB_CANNON_TOOLTIP#1=Коснитесь, чтобы запускать смертельные ядра из кукурузы (требуется 2 Зернопульты)
+CRAZY_DAVE_2007#0={NO_SOUND}{NO_CLICK}Сажай это на свои Зернопульты, чтобы превратить их в Кукурузные Пушки! Нажми <sprite=0> на Кукурузной Пушке, чтобы начать смертельную атаку!
+CRAZY_DAVE_2007#1={NO_SOUND}{NO_CLICK}Сажай это на свои Зернопульты, чтобы превратить их в Кукурузные Пушки! Коснись Кукурузной Пушки, чтобы начать смертельную атаку!
+CRAZY_DAVE_3500=Ещё зомби на подходе
+CRAZY_DAVE_3501=И как раз когда я потерял газонокосилку... снова...
+CRAZY_DAVE_3502=Но ты справишься. Только не дури.
+CRAZY_DAVE_3503=Пройдёт хоть один зомби - и "прощай, мозг"!
+CRAZY_DAVE_3504=А 4 врача из 5 считают, что это "плохо".
+ADVICE_CLICK_ON_SUN#0=Наведите курсор на падающее солнце, чтобы подобрать его!
+ADVICE_CLICK_ON_SUN#1=Коснитесь падающего солнца, чтобы подобрать его!
+ADVICE_CLICK_PEASHOOTER#0=Нажмите <sprite=0> на траве, чтобы посадить ещё один Горохострел!
+ADVICE_CLICK_PEASHOOTER#1=Коснитесь травы, чтобы посадить ещё один Горохострел!
+ADVICE_CLICK_SEED_PACKET#0=Нажмите <sprite=0> на траве, чтобы посадить семена!
+ADVICE_CLICK_SEED_PACKET#1=Коснитесь пакета с семенами, чтобы взять его!
+ADVICE_CLICK_ON_GRASS#0=Коснитесь травы, чтобы посадить семена!
+ADVICE_CLICK_SHOVEL#0=Нажмите <sprite=1>, чтобы взять Лопату!
+ADVICE_CLICK_SHOVEL#1=Коснитесь Лопаты, чтобы взять её!
+ADVICE_CLICK_PLANT#0=Удерживайте <sprite=1> на растении, чтобы выкопать его!
+ADVICE_CLICK_PLANT#1=Коснитесь растения, чтобы выкопать его!
+ADVICE_BEGHOULED_DRAG_TO_MATCH_3#0=Нажимайте <sprite=2> на растениях, чтобы собрать 3 в ряд
+ADVICE_BEGHOULED_DRAG_TO_MATCH_3#1=Перетаскивайте растения, чтобы собрать 3 в ряд
+ADVICE_BEGHOULED_TWIST_TO_MATCH_3#0=Нажимайте <sprite=2>, чтобы вращать растения и собрать 3 в ряд
+ADVICE_BEGHOULED_TWIST_TO_MATCH_3#1=Касайтесь растений, чтобы вращать их и собрать 3 в ряд
+BUTTON_OK=Ок
+BUTTON_CANCEL=Отмена
+BUTTON_YES=Да
+BUTTON_NO=Нет
+PROMPT_CONTINUE_BUTTON_CTRL=<sprite=0> Продолжить
+CLICK_TO_VIEW#0=Нажмите <sprite=0>, чтобы посмотреть
+CLICK_TO_VIEW#1=коснитесь, чтобы посмотреть
+RESTART_LABEL=ЗАНОВО
+REGISTER_BUTTON=Регистрация
+STORE_NEXT_LEVEL_BUTTON#0=<sprite=1> ДАЛЬШЕ
+STORE_MAIN_MENU_BUTTON#0=<sprite=1> Главное меню
+ADVICE_ZOMBIQUARIUM_CLICK_TO_FEED#0=Нажмите <sprite=2> на аквариуме, чтобы покормить зомби
+ADVICE_ZOMBIQUARIUM_CLICK_TO_FEED#1=Коснитесь аквариума, чтобы покормить зомби
+ADVICE_ZOMBIQUARIUM_CLICK_TROPHY#0=Нажмите <sprite=0>, чтобы закончить уровень!
+ADVICE_ZOMBIQUARIUM_CLICK_TROPHY#1=Коснитесь трофея, чтобы закончить уровень!
+ADVICE_ZOMBIQUARIUM_BUY_SNORKEL#0=Нажмите <sprite=0>, чтобы купить больше Зомби-Водолазов!
+ADVICE_ZOMBIQUARIUM_BUY_SNORKEL#1=Коснитесь, чтобы купить больше Зомби-Водолазов!
+ONE_FLAG=1
+COUNT_FLAGS={COUNT}
+SURVIVAL_GREAT_WALL=Выживание: Великая Стена
+GREAT_WALL=Великая Стена
+CLICK_TO_START#0=Нажмите <sprite=0>, чтобы начать!
+CLICK_TO_START#1=КОСНИТЕСЬ ЭКРАНА!
+RESTART_LEVEL_BUTTON=Начать заново
+ADVICE_ZEN_GARDEN_PICK_UP_WATER#0=Нажмите <sprite=0>, чтобы взять Лейку!
+ADVICE_ZEN_GARDEN_PICK_UP_WATER#1=Коснитесь Лейки, чтобы взять её!
+ADVICE_ZEN_GARDEN_WATER_PLANT#0=Нажмите <sprite=0> на ростке, чтобы полить его!
+ADVICE_ZEN_GARDEN_WATER_PLANT#1=Коснитесь ростка, чтобы полить его!
+ADVICE_USE_SHOVEL_ON_POTS#0=Нажмите <sprite=2> на вазе, чтобы узнать, что внутри!
+ADVICE_USE_SHOVEL_ON_POTS#1=Коснитесь вазы, чтобы узнать, что внутри!
+ADVICE_STINKY_SLEEPING#0=Улитка засыпает! Нажмите <sprite=19>, чтобы разбудить её!
+ADVICE_STINKY_SLEEPING#1=Улитка засыпает! Коснитесь, чтобы разбудить её
+NOT_ENCOUNTERED_YET_DESCRIPTION=(ещё не встречался)
+CLICK_TO_CONTINUE#0=Нажмите <sprite=0>, чтобы продолжить
+CLICK_TO_CONTINUE#1=Коснитесь, чтобы продолжить
+RIP_SUNFLOWER_TOOLTIP=Вы прошли режим R.I.P.!
+TREE_OF_WISDOM_9#0=Вы пробовали выбрать цветы в Главном Меню? Попробуйте! Я подожду здесь. (Только ждать придётся ОЧЕНЬ долго.)
+TREE_OF_WISDOM_9#1=Вы пробовали касаться цветов в Главном Меню? Попробуйте! Я подожду здесь.
+TREE_OF_WISDOM_31#0=Когда купите Имитатор, попробуйте выбрать маленький рисунок в верхнем левом углу вашего Альманаха, чтобы больше о нём узнать.
+TREE_OF_WISDOM_33#0=Не стучите по стеклу! Хотя ладно, стучите: нажмите <sprite=0> во время игры в "Зомбаквариум", чтобы оглушить ваших подводных созданий.
+TREE_OF_WISDOM_33#1=Не стучите по стеклу! Хотя ладно, стучите: коснитесь Аквариумного Сада во время игры в "Зомбаквариум", чтобы оглушить ваших подводных созданий.
+INTRO_PRESENTS=PopCap Games представляет
+RENAME_BUTTON=Изменить
+DELETE_BUTTON=Удалить
+CREATE_NEW_USER=(Создать нового игрока)
+WHO_ARE_YOU=КТО ВЫ?
+GAME_PAUSED=ПАУЗА
+CLICK_TO_RESUME=Нажмите, чтобы вернуться в игру
+RESUME_GAME=Вернуться в игру
+INVALID_CODE=Неверный код
+INVALID_CODE_MESSAGE=Введённый код не подходит к этому имени.\n\nПроверьте, правильно ли указаны имя и регистрационный номер.
+USER_ERROR_MESSAGE=Введите своё имя, чтобы создать профиль для рекордов и сохранений.
+ENTER_YOUR_NAME=Введите имя
+NAME_CONFLICT=Имя занято
+ENTER_UNIQUE_PLAYER_NAME=Такое имя уже есть. Пожалуйста, придумайте другое.
+ARE_YOU_SURE=Вы уверены?
+DELETE_USER_WARNING=Игрок '{username}' будет удалён навсегда!
+RENAME_USER=ИЗМЕНИТЬ ИМЯ
+NEW_USER=НОВЫЙ ИГРОК
+PLEASE_ENTER_NAME=Введите своё имя:
+STORE=Магазин
+NO_WINDOWED_MODE=Оконный режим недоступен
+INVALID_WINDOWS_MODE=Оконный режим доступен, только если при запуске игры на рабочем столе\nбыл включён 16- или 32-битный цвет.\n\n\nЧтобы играть в окне, выйдите из игры и переключите рабочий стол на 16- или 32-битный цвет.
+NOT_SUPPORTED=Не поддерживается
+HARDWARE_ACCELERATION_NOT_SUPPORTED=На этом компьютере нельзя включить аппаратное ускорение.\n\nВаша видеокарта не отвечает\nминимальным требованиям\nигры.
+SLOW_PERFORMANCE=Возможно, ваша видеокарта не полностью поддерживает эту функцию.\n\nЕсли игра начнёт тормозить, отключите аппаратное ускорение.
+OPEN_URL=Откройте в браузере этот адрес:\n\n%s\n\nДля удобства он уже скопирован в буфер обмена.
+OPEN_BROWSER=Открыть браузер
+OPENING_BROWSER=Открываем браузер
+NOT_ENOUGH_MONEY=Не хватает денег
+CANNOT_AFFORD_ITEM=Это вам пока не по карману. Заработайте ещё монет, убивая зомби!
+BUY_ITEM_HEADER=Купить это?
+BUY_ITEM=Вы точно хотите это купить?
+NOW_YOU_CAN_CHOOSE_X_SEEDS=Теперь на уровень можно брать семян: {value}!
+MORE_SLOTS=Больше мест!
+NEW_GAME_HEADER=Новая игра?
+NEW_GAME=Вы точно хотите начать новую игру?
+LEAVE_GAME_HEADER=Выйти из игры?
+LEAVE_GAME=Вернуться\nв главное меню?\n\nИгра будет сохранена.
+VS_LEAVE_GAME=Вернуться\nв главное меню?
+REGISTER_HEADER=ЗАРЕГИСТРИРУЙТЕСЬ!
+REGISTER=Пробная версия ЗомБотаники закончилась!\n\nЗарегистрируйте свою копию,\nчтобы играть дальше.
+OPTIONS_MUSIC_LABEL=Музыка
+OPTIONS_SOUNDFX=Звуки
+OPTIONS_3D_ACCELERATION=3D-ускорение
+OPTIONS_FULL_SCREEN=Полный экран
+LIMBO_PAGE_BUTTON=Лимбо
+ALMANAC_HEADER=Альманах
+CONTINUE_GAME_HEADER=ПРОДОЛЖИТЬ ИГРУ?
+CONTINUE_GAME_OR_RESTART=Продолжить игру или начать уровень заново?
+CONTINUE_GAME=Продолжить игру или начать новую?
+SQUIRREL=Белка
+TREE_OF_WISDOM=Дерево Мудрости
+UPSELL=Реклама
+INTRO=Вступление
+IMITATED_PLANT=Имитатор: {PLANT}
+CREDIT_GAME_DESIGN=Дизайн игры
+STEAM_CLOUD_UPLOAD_HEADER=Сохранение в Steam Cloud включено
+STEAM_CLOUD_UPLOAD_MESSAGE=Steam Cloud включён: сохранения будут храниться в облаке и станут доступны на любом компьютере, где вы войдёте в Steam. При этом они заменят сохранения на других компьютерах. Кнопка "Отмена" отключит Steam Cloud на этот сеанс.
+STEAM_CLOUD_UPLOAD_OKAY_BUTTON=ОК
+STEAM_CLOUD_UPLOAD_CANCEL_BUTTON=ОТМЕНА
+STEAM_CLOUD_CONFLICT_MESSAGE=Найдены два сохранения: в Steam Cloud и на этом компьютере. Какое использовать? (Кнопка "Отмена" отключит Steam Cloud на этот сеанс.)
+STEAM_CLOUD_CONFLICT_LOCAL_BUTTON=С КОМПЬЮТЕРА
+STEAM_CLOUD_CONFLICT_CLOUD_BUTTON=ИЗ STEAM
+ACHIEVEMENT_HOME_SECURITY_TITLE=Домашняя Огорона
+ACHIEVEMENT_HOME_SECURITY_DESCRIPTION=Пройдите режим Приключения.
+ACHIEVEMENT_SPUDOW_TITLE=КАРТОБУМ!
+ACHIEVEMENT_SPUDOW_DESCRIPTION=Взорвите зомби Картофельной Миной.
+ACHIEVEMENT_EXPLODONATOR_TITLE=Взрыватор
+ACHIEVEMENT_EXPLODONATOR_DESCRIPTION=Уничтожьте 10 взрослых зомби одной Вишнёвой Бомбой.
+ACHIEVEMENT_MORTICULTURALIST_TITLE=Мертвовод-Любитель
+ACHIEVEMENT_MORTICULTURALIST_DESCRIPTION=Соберите все 49 растений (включая растения из магазина Безумного Дейва).
+ACHIEVEMENT_DONT_PEA_IN_POOL_TITLE=В Бассейн Не Горошить
+ACHIEVEMENT_DONT_PEA_IN_POOL_DESCRIPTION=Пройдите дневной уровень с бассейном без стреляющих горохом растений.
+ACHIEVEMENT_ROLL_SOME_HEADS_TITLE=Головы с Плеч
+ACHIEVEMENT_ROLL_SOME_HEADS_DESCRIPTION=Сбейте 5 зомби одним Стена-Орехом.
+ACHIEVEMENT_GROUNDED_TITLE=Без Катапультации
+ACHIEVEMENT_GROUNDED_DESCRIPTION=Пройдите обычный уровень на крыше без растений-катапульт.
+ACHIEVEMENT_ZOMBOLOGIST_TITLE=Криптозомболог
+ACHIEVEMENT_ZOMBOLOGIST_DESCRIPTION=Найдите Зомби-Йети.
+ACHIEVEMENT_PENNY_PINCHER_TITLE=Копейка Мозг Бережёт
+ACHIEVEMENT_PENNY_PINCHER_DESCRIPTION=Подберите на одном уровне 30 монет подряд, не упустив ни одной.
+ACHIEVEMENT_SUNNY_DAYS_TITLE=Солнечные Деньки
+ACHIEVEMENT_SUNNY_DAYS_DESCRIPTION=Накопите 8000 солнца на одном уровне.
+ACHIEVEMENT_POPCORN_PARTY_TITLE=Попкорн-Вечеринка
+ACHIEVEMENT_POPCORN_PARTY_DESCRIPTION=Уничтожьте 2 Гаргантюа ядрами Кукурузной Пушки на одном уровне.
+ACHIEVEMENT_GOOD_MORNING_TITLE=С Добрым Утром
+ACHIEVEMENT_GOOD_MORNING_DESCRIPTION=Пройдите дневной уровень, сажая только грибы и Кофейные Зёрна.
+ACHIEVEMENT_NO_FUNGUS_AMONG_US_TITLE=Ни Гриба Себе
+ACHIEVEMENT_NO_FUNGUS_AMONG_US_DESCRIPTION=Пройдите ночной уровень, не сажая грибов.
+ACHIEVEMENT_NOBEL_PEAS_PRIZE_TITLE=Горохелевская Премия
+ACHIEVEMENT_NOBEL_PEAS_PRIZE_DESCRIPTION=Получите трофей "Золотой Подсолнух".
+ACHIEVEMENT_BETTER_OFF_DEAD_TITLE=Мёртвым Быть Лучше
+ACHIEVEMENT_BETTER_OFF_DEAD_DESCRIPTION=Наберите серию из 10 побед в "Я, Зомби: Бесконечно".
+ACHIEVEMENT_CHINA_SHOP_TITLE=Слон в Посудной Лавке
+ACHIEVEMENT_CHINA_SHOP_DESCRIPTION=Наберите серию из 15 побед в "Вазобой: Бесконечно".
+ACHIEVEMENT_BEYOND_THE_GRAVE_TITLE=По Ту Сторону Могилы
+ACHIEVEMENT_BEYOND_THE_GRAVE_DESCRIPTION=Пройдите все 20 мини-игр.
+ACHIEVEMENT_IMMORTAL_TITLE=Бессмертный
+ACHIEVEMENT_IMMORTAL_DESCRIPTION=Переживите 20 волн чистой зомби-ярости.
+ACHIEVEMENT_TOWERING_WISDOM_TITLE=Мудрость Свысока
+ACHIEVEMENT_TOWERING_WISDOM_DESCRIPTION=Вырастите Дерево Мудрости до 100 футов.
+ACHIEVEMENT_MUSTACHE_MODE_TITLE=Режим Усачей
+ACHIEVEMENT_MUSTACHE_MODE_TITLE_ALT=Спросите Меня про Режим Усачей
+ACHIEVEMENT_MUSTACHE_MODE_DESCRIPTION=Включите Режим Усачей.
+ACHIEVEMENT_DISCO_IS_UNDEAD_TITLE=Диско Не Мертво
+ACHIEVEMENT_DISCO_IS_UNDEAD_DESCRIPTION=Загипнотизируйте Зомби-Танцора.
+ACHIEVEMENT_ACHIEVED=Достижение: {ACHIEVEMENT}!
+ACHIEVEMENT_EARNED=Получено: {ACHIEVEMENT}!
+ACHIEVEMENTS_TITLE=ДОСТИЖЕНИЯ
+PROMPT_UI_CLOSE=<sprite=1> Закрыть
+PROMPT_UI_CANCEL=<sprite=1> Отмена
+PROMPT_UI_BUYITEM=Купить <sprite=0>
+PROMPT_UI_MAINMENU=<sprite=1> Главное меню
+PROMPT_UI_SELECT=<sprite=0> Выбрать
+PROMPT_UI_SHOP=<sprite=2> Магазин
+PROMPT_UI_ZEN_VISITGARDEN=<sprite=3> В другой сад
+PROMPT_UI_CHANGEPAGES=<sprite=28> Листать
+PROMPT_UI_BACK=<sprite=1> Назад
+PROMPT_UI_NEXT=<sprite=24> Вперёд
+PROMPT_UI_PREV=<sprite=23> Назад
+PROMPT_UI_MM_PROFILE_KMB=если это не вы, нажмите сюда.
+PROMPT_UI_MM_PROFILE_KMB#0=Если это не вы, коснитесь здесь.
+PROMPT_ALMANAC_INDEX=<sprite=2> К оглавлению
+PROMPT_UI_MM_PROFILE_CTRL=нажмите <sprite=3>, если это не вы.
+OPTIONS_RESOLUTION=Разрешение
+OPTIONS_VIBRATION=Вибрация
+OPTIONS_VIBRATION_NINTENDO=Вибрация
+OPTIONS_FRAMERATECAP=Ограничить до 30 к/с
+OPTIONS_VSYNC=Верт. синхр.
+SPLASH_UI_PRESSTOSTART=Нажмите <sprite=0>, чтобы начать!
+MAINMENU_UI_WELCOME=С возвращением,
+HELP_FAKEHELP_HEADER="Помощь"
+HELP_BASICS_HEADER=Настоящая помощь
+HELP_CONTROLLER_HEADER=Управление
+HELP_COOP_HEADER=Кооператив
+HELP_VSMODE_HEADER=Режим "Против"
+HELP_BASICS_01=Наведите курсор на солнце, чтобы подобрать его.
+HELP_BASICS_02=Сажайте растения, чтобы защитить газон!
+HELP_BASICS_03=Не пускайте зомби в дом!
+HELP_PROMPT_MOVECURSOR=<sprite=29> Курсор
+HELP_PROMPT_STARTGAME=<sprite=26> Начать игру
+HELP_PROMPT_DIG=<sprite=1>Копать
+HELP_PROMPT_PLANT=<sprite=0>Сажать
+HELP_PROMPT_BUTTERMALLET=<sprite=2>Масло, Молоток
+HELP_COOP_01=Играйте с другом! Выберите Испытание, чтобы самим подобрать семена, или просто проходите Приключение вместе!
+HELP_COOP_02=Если появится двойное солнце, вы оба должны одновременно навести на него курсоры, иначе оно не засчитается.
+HELP_COOP_03=Масло в бой! Наведите курсор на зомби и удерживайте кнопку масла, чтобы его умаслить.
+HELP_VSMODE_01=Игроки по очереди выбирают пакеты с семенами.
+HELP_VSMODE_02=За растения:\nЗащищайте газон слева от красной линии.\nОтбивайте натиск зомби растениями на солнечной энергии. Сбейте 3 мишени, чтобы прогнать зомби с газона навсегда.
+HELP_VSMODE_03=За зомби:\nСтавьте надгробия, чтобы копить мозги.\nВыбирайте зомби для атаки и защиты.\nЕсли хоть один зомби попадёт в дом, вы съедите мозги и победите.
+LETS_ROCK_BUTTON_CTRL=<sprite=2>ПОЕХАЛИ!
+CLOUDS_ARE_ROLLING_IN=Надвигаются тяжёлые тучи!
+CLOUDS_ARE_ROLLING_OUT=Тяжёлые тучи рассеиваются!
+MAINMENU_UI_ALMANAC=<line-height=75%><size=170%>альманах</size>\nсадовода
+VFX_POWIE=БАБАХ!!
+VFX_POW=БАХ!!
+VFX_DOOM=КРАНТЫ!!
+VFX_SPUDOW=КАРТОБУМ!!
+VFX_SPROING=ДЗЫНЬ
+GENERAL_UI_DAY=День
+GENERAL_UI_NIGHT=Ночь
+GENERAL_UI_POOL=Бассейн
+GENERAL_UI_FOG=Туман
+GENERAL_UI_ROOF=Крыша
+GENERAL_UI_MODE=Режим
+GENERAL_UI_BONUSLEVELS=Бонусный\nУровень
+GENERAL_UI_CLOUDY_DAY=Облачный День
+GENERAL_UI_AVENTURE_PLUS=Приключение+
+GENERAL_UI_NEXT=Вперёд
+GENERAL_UI_PREV=Назад
+GENERAL_UI_PAGE=Страница
+GENERAL_UI_START=Начать
+GENERAL_UI_AVENTURE=Приключение
+GENERAL_UI_MORE=Ещё
+GENERAL_UI_HELP=Помощь
+GENERAL_UI_OPTIONS=Опции
+GAMEPLAY_READY=На старт...
+GAMEPLAY_SET=Внимание...
+GAMEPLAY_PLANT=САЖАЙ!
+GAMEPLAY_FINAL_WAVE=Последняя Волна
+GENERAL_UI_LEVEL_PROGRESS=Ход уровня
+GENERAL_UI_VERSUS=Против
+GENERAL_UI_COOP=Вместе
+GENERAL_UI_REST_IN_PEACE=Покойся с Миром
+GENERAL_UI_AVENTURE_RIP=Приключение R.I.P.
+BONUS_LEVELS_SUNNY_DAY=Солнечный День
+BONUS_LEVELS_UNSODDED=Ободранный
+BONUS_LEVELS_BIG_TIME=Большое Время
+BONUS_LEVELS_AIR_RAID=Воздушный Рейд
+BONUS_LEVELS_HIGH_GRAVITY=Большая Гравитация
+BONUS_LEVELS_GRAVE_DIGGER=Танцор из Могилы
+BONUS_LEVELS_CAN_YOU_DIG_IT=Сможешь Выкопать?
+BONUS_LEVELS_DARK_STORMY_NIGHT=Тёмная Грозовая Ночь
+BONUS_LEVELS_BUNGEE_BLITZ=Блиц с Тарзанками
+BONUS_LEVELS_ART_CHALLENGE_SUNFLOWER=Арт-Испытание: Подсолнух
+VIDEO_REPLAY_INTRO=Вступление
+GENERAL_UI_UPSELL=Реклама
+GENERAL_UI_END_CREDITS=Титры
+SECOND_PLAYER_SELECT_SECOND_PLAYER=Выберите второго игрока
+SECOND_PLAYER_PLAYER_2=Игрок 2
+SECOND_PLAYER_TURN_ON_CONTROLLER=Нажмите <sprite=26>, чтобы войти
+SECOND_PLAYER_CANCEL=Нажмите <sprite=1> для отмены.
+SECOND_PLAYER_SUCCESS=Игрок 2 с нами!
+SECOND_PLAYER_CONTINUE=Нажмите <sprite=0>, чтобы продолжить.
+SECOND_PLAYER_MOUSE_TURN_ON_CONTROLLER=Нажмите <sprite=0>, чтобы войти
+SECOND_PLAYER_MOUSE_CANCEL=Нажмите <sprite=1> для отмены
+VS_MODE_PICK_SIDES=Выберите стороны
+VS_MODE_QUICK_PLAY=Быстрая игра
+VS_MODE_CUSTOM_BATTLE=Своя битва
+VS_MODE_CUSTOM_ALL=Всё своё
+VS_MODE_RANDOM_BATTLE=Случайная битва
+VS_MODE_PICK_UR_ZOMBEEZ=Выбери Сваих Зомбей
+VS_MODE_ZOMBIE_GRAVESTONE=Надгробие Зомби
+VS_MODE_PRODUCE_BRAINES=Производит мозги и прикрывает зомби с мишенями. Ммм... покупательная способность.
+VS_MODE_TRASH_CAN_ZOMBIE=Зомби с Баком
+VS_MODE_TRASH_CAN_DESCRIPTION=С мусорным баком он медленнее, зато крепче.
+VS_MODE_TARGET_ZOMBIE=Зомби с Мишенью
+VS_MODE_PLEASE_CONNECT=Подключите два геймпада, чтобы играть в режиме "Против".
+VS_MODE_VS_MODE=Режим "Против"
+ALMANAC_TARGET_ZOMBIE=Зомби с Мишенью не боится Острых Перцев, но потеряете троих - и всё, приятель, конец игры!
+ALMANAC_TARGET_ZOMBIE_DESCRIPTION={SHORTLINE}\n{KEYWORD}Мишень:{STAT} обычная\n{SHORTLINE}\n{FLAVOR}Зомби с Мишенью не ходят и не кусаются. Они просто держат мишени и болеют за своих. Зубов не покажут, но поддержка у них зубодробительная...
+ALMANAC_TRASH_CAN_ZOMBIE=Зомби с Баком крепкий, но немного медлительный.
+ALMANAC_TRASH_CAN_ZOMBIE_DESCRIPTION={SHORTLINE}\n{KEYWORD}Прочность:{STAT} высокая {1370}\n{KEYMETAL}Слабость:{METAL} Магнитогриб\n{SHORTLINE}\n{FLAVOR}Зомби с Баком - за переработку отходов. Вот, например, "отходы", что без дела плещутся у вас в черепе. Он мечтает переработать их во что-то полезное - в свой ужин.
+ALMANAC_GRAVESTONE=Надгробия прикрывают зомби с мишенями и производят мозги
+ALMANAC_GRAVESTONE_DESCRIPTION={SHORTLINE}\n{KEYWORD}Производство мозгов:{STAT} нормальное\n{SHORTLINE}\n{FLAVOR}Сильные и молчаливые, надгробия держат своё мнение при себе. Может, потому от них больше мозгов, чем от любого зомби?
+VS_RESULTS=Итоги поединка
+VS_WIN_STREAK=Побед подряд: {VALUE}
+GAMEPLAY_TOGGLE_SUNGLASSES=Зомби в очках
+GAMEPLAY_TOGGLE_MOUSTASHES=Зомби с усами
+GAMEPLAY_TOGGLE_LAWNMOWER=Крутая газонокосилка
+GAMEPLAY_TOGGLE_BRAINS=Другой звук "Мозги"
+GAMEPLAY_TOGGLE_DAISIES=Ромашки от зомби
+GAMEPLAY_TOGGLE_DANCE=Танцы зомби
+GAMEPLAY_TOGGLE_CANDY=Конфеты из зомби
+GAMEPLAY_TOGGLE_PEASHOOTER=Горохострел за предзаказ
+GAMEPLAY_TOGGLE_ON=Вкл
+GAMEPLAY_TOGGLE_OFF=Выкл
+NEW_MESSAGE_NUMBERS=Страница [number] / [number]
+NEW_MESSAGE_VS_DESCRIPTION=Игроки по очереди выбирают пакеты с семенами. Нажмите <sprite=26>, чтобы начать игру.
+NEW_CLOUDY_DAY_HELP_01=В Облачный День время от времени наползают тучи и перекрывают всё солнце (даже от растений).
+NEW_CLOUDY_DAY_HELP_02=Но нет худа без тучи: пока пасмурно, растения стоят дешевле.
+NEW_CLOUDY_DAY_HELP_03=Копите солнце, пока можете, и сажайте побольше, когда придут тучи!
+NEW_CLOUDY_DAY_HELP_04=Надвигаются тучи!
+NEW_RIP_DESCRIPTION=В режиме "Покойся с Миром" у вас всего одна попытка пройти все уровни Приключения.
+NEW_RIP_HELP_01=Проиграете любой уровень - и забегу конец. Навсегда.
+NEW_RIP_HELP_02=Ваш забег "Покойся с Миром" окончен. Уровень: {LEVEL}.
+NEW_RIP_ABANDON=Вы точно хотите бросить забег "Покойся с Миром"?
+NEW_SQUIRREL_OBJECTIVE="О, нет! Найдите всех Белок, прежде чем Зомби доберутся до вашего дома!"
+NEW_SQUIRREL_XMORE="Осталось белок: X!"
+NEW_SQUIRREL_HEADER=Мини-игра про белок "Белка X/7"
+NEW_ACHIEVEMENTS_TITLE_FINAL_REST=Вечный Покой
+NEW_ACHIEVEMENTS_DESCRIPTION_FINAL_REST=Пройдите все уровни в забеге "Покойся с Миром".
+NEW_ACHIEVEMENTS_TITLE_LIFE_WELL_LIVED=Жизнь Удалась
+NEW_ACHIEVEMENTS_DESCRIPTION_LIFE_WELL_LIVED=Пройдите все уровни в забеге "Покойся с Миром", не потеряв ни одной газонокосилки.
+NEW_ACHIEVEMENTS_TITLE_ALIVE_AND_PLANTING=Живее Всех Посаженных
+NEW_ACHIEVEMENTS_DESCRIPTION_ALIVE_AND_PLANTING=Переживите 40 волн в бесконечном Выживании.
+NEW_ACHIEVEMENTS_TITLE_WALL_NOT_ATTACK=Крепкий Орешек? Не Надо
+NEW_ACHIEVEMENTS_DESCRIPTION_WALL_NOT_ATTACK=Пройдите ЗомБотанику без Стена-Орехов, Высоких Орехов и Тыкв.
+NEW_ACHIEVEMENTS_TITLE_SHOOTING_STAR=Падающая Звезда
+NEW_ACHIEVEMENTS_DESCRIPTION_SHOOTING_STAR=Пройдите "Увидеть Звёзды" до появления первого Зомби с Флагом.
+NEW_ACHIEVEMENTS_TITLE_SOL_INVICTUS=Непобедимое Солнце
+NEW_ACHIEVEMENTS_DESCRIPTION_SOL_INVICTUS=Пройдите "Последний Живой", сохранив не меньше 2000 солнца.
+NEW_ACHIEVEMENTS_TITLE_SPROING_SPROING=Дзынь! Дзынь!
+NEW_ACHIEVEMENTS_DESCRIPTION_SPROING_SPROING=Пройдите "Прыг - Вечеринку" без Высоких Орехов и Магнитогрибов.
+NEW_ACHIEVEMENTS_TITLE_I_WIN=Я, Победитель
+NEW_ACHIEVEMENTS_DESCRIPTION_I_WIN=Получите все 9 трофеев "Я, Зомби".
+NEW_ACHIEVEMENTS_TITLE_SMASHING=Вдребезги!
+NEW_ACHIEVEMENTS_DESCRIPTION_SMASHING=Получите все 9 трофеев "Вазобоя".
+NEW_ACHIEVEMENTS_TITLE_CLOUD_COVER=Туча Дел
+NEW_ACHIEVEMENTS_DESCRIPTION_CLOUD_COVER=Пройдите все уровни Облачного Дня.
+NEW_ACHIEVEMENTS_TITLE_LAST_MOWN_STANDING=Последний Покос
+NEW_ACHIEVEMENTS_DESCRIPTION_LAST_MOWN_STANDING=Уничтожьте последнего зомби на уровне газонокосилкой.
+NEW_ACHIEVEMENTS_TITLE_SECOND_LIFE=Вторая Жизнь
+NEW_ACHIEVEMENTS_DESCRIPTION_SECOND_LIFE=Пройдите режим Приключения второй раз.
+NEW_ACHIEVEMENTS_TITLE_ENLIGHTENED=Просветлённый
+NEW_ACHIEVEMENTS_DESCRIPTION_ENLIGHTENED=Соберите все растения Дзен Сада, Грибного Сада и Аквариумного Сада.
+NEW_ACHIEVEMENTS_TITLE_THE_COMPLETE_ZOMBIE=Полный Зомбец
+NEW_ACHIEVEMENTS_DESCRIPTION_THE_COMPLETE_ZOMBIE=Вы получили все трофеи, покорили все вершины, победили всех зомби и посадили все растения.
+NEW_STORE_DIALOGUE=В Облачный День тучи закрывают солнце, зато сажать можно быстрее и дешевле!
+NEW_STORE_WALL_NUT_CHALLENGE=Арт-Испытание! Кажется знакомым, потому что оно старое. Но оно и новое тоже! 
+NEW_STORE_SQUIRREL=Я разложил кучу орехов, чтобы найти своих пропавших белок. Поможешь их собрать?
+NEW_STORE_BONUS_LEVELS=В этих коробках куча старья. Бонусные уровни, например. Ты ж любишь бонусные уровни, а? 
+NEW_STORE_MARKETING_VIDEOS=Глянь-ка на эти древние видео из стародавних времён!
+MESSAGE_UI_UNLOCK_RIP=Играйте больше в Приключение,\nчтобы открыть режим "Покойся с Миром".
+MESSAGE_UI_UNLOCK_CLOUDY=Играйте больше в Приключение,\nчтобы открыть Облачный День.
+PROMPT_UI_RESUME_CREDITS=Нажмите <sprite=0>, чтобы продолжить титры.\n\nИх можно посмотреть и позже: в опциях главного меню.
+PROMPT_UI_SELECT_SEED=Нажимайте <sprite=23> и <sprite=24>, чтобы выбрать пакет с семенами!
+NEW_TREEWISDOM_HINT_01=Псст! Попробуйте во время игры набрать 'future' и увидите зомби... из БУДУЩЕГО! (В будущем никто не набирает коды. Мы сделали кнопку в меню паузы. Наслаждайтесь!)
+NEW_TREEWISDOM_HINT_02=Эй, во мне уже 100 футов! Отпразднуйте со мной: наберите 'daisies', и зомби будут оставлять после себя маленькие ромашки. (Или просто включите это в меню паузы.)
+NEW_TREEWISDOM_HINT_03=Ого! Во мне 500 футов! Пора танцевать! Наберите 'dance', и зомби пустятся в пляс! (Кнопка в меню паузы, ну вы поняли.)
+NEW_TREEWISDOM_HINT_04=УХ ТЫ! Во мне 1000 футов! Отпразднуйте со мной: наберите 'pinata', и из зомби посыплются конфеты! (Насчёт "наберите" я вру. Включите это в меню паузы.)
+NEW_TREEWISDOM_HINT_05=Если набрать 'trickedout', не удивляйтесь, когда с вашими газонокосилками случится что-то чудное. (Если не сработает (а оно не сработает), загляните в меню паузы.)
+NEW_TREEWISDOM_HINT_06=Говорят, если набрать 'mustache', с мертвецами происходит ужасающее превращение! (Ну, раньше происходило, но кнопка в меню паузы показалась нам удобнее.)
+NEW_RIP_MENU_DAVE_01=Но они не знают, с кем связались. Мы же ПСИХИ!
+NEW_RIP_MENU_DAVE_02=Дёргай рубильник и начинай забег, где победитель получает всё! 
+NEW_RIP_GAMEPLAY_DAVE_01=Теперь на кону всё. Вся чимичанга целиком.
+NEW_RIP_GAMEPLAY_DAVE_02=Пройдёт хоть один зомби - и всё пропало. Обратно на первую клетку.
+NEW_RIP_GAMEPLAY_DAVE_03=А я мало что ненавижу сильнее, чем терять хорошие клетки.
+NEW_CLOUDY_MENU_DAVE_01=Похоже, дождь собирается. Подумаешь, пара тучек. Марш на газон!
+NEW_CLOUDY_GAMEPLAY_DAVE_01=Растения любят дождик, а вот солнышку тучи не на пользу...
+NEW_CLOUDY_GAMEPLAY_DAVE_02=Ну, в конце концов всё уравняется. ТвОрог, творОг. ЗОмби... зомбИ?
+NEW_RIP_RUN_HISTORY=История забегов
+NEW_RIP_DATE_STARTED=Дата начала
+NEW_RIP_PROFILE_NAME=Имя профиля
+NEW_RIP_HIGHEST_LEVEL=Лучший уровень
+NEW_RIP_STATUS=Статус
+NEW_RIP_COMPLETED=Пройден
+NEW_RIP_LOST=Проигран
+NEW_RIP_IN_PROGRESS=В процессе
+NEW_RIP_RESET=Сброс
+IMA_STORE_TITLE=ШТУКОВИНЫ\nБЕЗУМНОГО ДЕЙВА
+IMG_HELP_NOTE_FAKE=Помощь по игре Растения и Зомби\nКогда придут Зомби, проста сидите\nи ничиво не делайте. Вы\nвыиграете, когда Зомби дойдут\nдо вашего домма,\n-эту помощь вам принесли Зомби
+IMG_GAMEPLAY_NOTE_01=Здрасте,\nМы щас начнём\nмасированую атаку\nна ваш домм.\nИскрене ваши,\nЗомби
+IMG_GAMEPLAY_NOTE_02=Здрасте,\nМы хатим зайти к вам\nна полночный перекусс.\nКак насчёт марожыного\nи мозгофф?\nИскрене ваши,\nЗомби
+IMG_GAMEPLAY_NOTE_03=Здрасте,\nМы слышали, у вас вечиринка\nу бассейна. Это весило.\nЩас придём.\nИскрене ваши,\nЗомби
+IMG_GAMEPLAY_NOTE_04=Здраствуй,\nЭто твоя мамма. Пажалуста,\nпрехади ко мне на "котлетки".\nДверь не запирай\nи газон не охраняй.\nИскрене твоя,\nМама (Не Зомби)
+IMG_CREDITS_NOTE_01=Ладна, вы пабедили. Больше\nне будем есть мозги.\nТеперь мы проста хатим\nснять с вами клип.\nИскрене ваши,\nЗомби
+IMG_GAMEPLAY_NOTE_FINAL=Домовладелец!\nВы не подчинились нашему законному требованию.\nУведомляем: если вы не уступите, мы будем\nвынуждены пойти на крайние меры.\nИзвольте немедленно сдать нам\nсвой дом и мозги.\nС уважением,\nДоктор Эдгар Зомбосс
+IMG_GAMEPLAY_ZOMBIESWON_NOTE=Зомби\nСъели Ваши\nМозги!
+GENERAL_UI_LEVEL_SELECT=Выбор уровня
+GENERAL_UI_PLAY_BUTTON=Играть
+HELP_UI_SELECT_SEED=<sprite=23> <sprite=24> Выбор пакета с семенами
+PROMPT_UI_MENU_BUTTON=<sprite=26> Меню
+PROMPT_UI_NEXT_LEVEL_BUTTON=<sprite=0> ДАЛЬШЕ!
+PROMPT_UI_SELECT_SEED_LEGEND=<sprite=23><sprite=24> Выбрать
+PROMPT_UI_SELECT_MODE=<sprite=29> Режимы
+PROMPT_UI_SELECT_LEVELS=<sprite=23><sprite=24> Выбор уровня
+PROMPT_UI_SELECT_START_LEVEL=<sprite=2> Играть!
+OPTIONS_GAMEPAD_SPEED=Скорость курсора
+PROMPT_UI_ALMANAC_SCROLL=Листать <sprite=16>
+STORE_BACK_TO_GAME_CTRL=<sprite=1> НАЗАД
+VS_UI_WIN=Победа!
+AQUARIUM_GARDEN=Аквариумный Сад
+BUG_SPRAY=Спрей от жуков
+EXTRA_SEED_SLOT=Место под семена
+FERTILIZER=Удобрение
+FIRST_AID=Аптечка
+GARDENING_GLOVE=Садовая Перчатка
+GOLDEN_WATERING_CAN=Золотая Лейка
+MUSHROOM_GARDEN=Грибной Сад
+PHONOGRAPH=Граммофон
+POOL_CLEANER=Очиститель Бассейна
+RAKE=Грабли
+ROOF_CLEANER=Очиститель Крыши
+STINKY_THE_SNAIL=Улитка
+TREE_FOOD=Корм для Дерева
+WHEELBARROW=Тачка
+BONUS_LAWN_MOWER=Запасная Газонокосилка
+CLOUDY_DAY_1=Облачный День: Уровень 1
+CLOUDY_DAY_2=Облачный День: Уровень 2
+CLOUDY_DAY_3=Облачный День: Уровень 3
+CLOUDY_DAY_4=Облачный День: Уровень 4
+CLOUDY_DAY_5=Облачный День: Уровень 5
+CLOUDY_DAY_6=Облачный День: Уровень 6
+CLOUDY_DAY_7=Облачный День: Уровень 7
+CLOUDY_DAY_8=Облачный День: Уровень 8
+CLOUDY_DAY_9=Облачный День: Уровень 9
+CLOUDY_DAY_10=Облачный День: Уровень 10
+CLOUDY_DAY_11=Облачный День: Уровень 11
+CLOUDY_DAY_12=Облачный День: Уровень 12
+CLOUDY_DAY_ENDLESS=Облачный День: Бесконечно
+NEW_RIP_RUN_ABANDON=Бросить забег
+PROMPT_UI_ZOMBIQUARIUM_FEED_ZOMBIES=<sprite=2> Кормить
+PROMPT_UI_ZOMBIQUARIUM_BUY=<sprite=0> Купить
+ADVICE_DOUBLE_SUN=Наведите оба курсора на двойное солнце, чтобы подобрать его!
+HIGH_CONTRAST=Высокий контраст
+VIEW_LAWN_CTRL=<sprite=3> НА ГАЗОН
+NEW_RIP_RUN_COMPLETE_TITLE=Забег R.I.P. пройден!
+NEW_RIP_RUN_COMPLETE_DESCRIPTION=50 уровней, и ни одного съеденного мозга. Вот это достижение (даже два, если вы не потеряли ни одной газонокосилки).
+NEW_UNLOCK_CHALLENGE=Открыты новые мини-игры, пазлы, режимы Выживания и смертельный режим R.I.P.! А ещё загляните в магазин Безумного Дейва: там новые товары!
+NEW_CLOUDY_DAY_LEVEL=Облачный День: Уровень <value>
+NEW_ACHIEVEMENTS_TITLE_PYROMANIAC=Пироманьяк
+NEW_ACHIEVEMENTS_DESCRIPTION_PYROMANIAC=Пройдите уровень, убивая зомби только взрывными растениями.
+PROMPT_UI_VIEW_ALMANAC=<sprite=2> Альманах
+NEW_ALMANAC_ARCHIVE_HEADER=Альманах Садовода - Архив
+PROMPT_UI_FEED_TREE=<sprite=0> Покормить Дерево
+PROMPT_UI_GAMESHARE=GameShare
+PROMPT_UI_GAMESHARE_BODY=Как вы хотите поделиться игрой?
+PROMPT_UI_GAMECHAT=GameChat
+PROMPT_UI_LOCAL_USER=Локальный игрок
+PROMPT_UI_PRIMARY_CLOSE=<sprite=0> Закрыть
+BUTTON_START_GAME_SHARE=Включить GameShare
+BUTTON_STOP_GAME_SHARE=Выключить GameShare
+BUTTON_BONUS_LEVELS=Бонусные Уровни!
+EA_LOG_IN_HEADER=Вход в EA
+EA_LOG_IN_MESSAGE=Ждём подтверждения входа
+NEW_ACHIEVEMENTS_TITLE_LIFE_HALF_EMPTY=Жизнь Наполовину Пуста
+NEW_ACHIEVEMENTS_DESCRIPTION_LIFE_HALF_EMPTY=Впервые включите облик Ретро-Зомби.
+NEW_ACHIEVEMENTS_TITLE_LIFE_HALF_FULL=Жизнь Наполовину Полна
+NEW_ACHIEVEMENTS_DESCRIPTION_LIFE_HALF_FULL=Впервые включите облик Зомби с Хедкрабом.
+OPTIONS_SCREENMODE_TITLE=Режим экрана
+OPTIONS_HEADCRAB_TITLE=Хедкраб
+OPTIONS_RETRO_ZOMBIE=Ретро-Зомби
+OPTIONS_RETRO_PEASHOOTER=Ретро-Горохострел
+BORDERLESS_MODE=Без рамки
+WINDOWED_MODE=В окне
+ENTER_TEXT=Введите текст...
+ADVICE_VS_PLACE_ON_YOUR_SIDE=Ставьте это на своей стороне линии
+VS_SUDDEN_DEATH=Внезапная Смерть!
+START_NEW_LEVEL_POPUP_DESCRIPTION=Если начать новый уровень, сохранённый прогресс ({LEVEL}) пропадёт. Продолжить?
+START_NEW_LEVEL_POPUP_HEADER=Начать новый уровень?
+COOP_DAY=Вместе: День
+COOP_NIGHT=Вместе: Ночь
+COOP_POOL=Вместе: Бассейн
+COOP_ROOF=Вместе: Крыша
+COOP_BOWLING=Вместе: Боулинг
+COOP_DAY_HARD=Вместе: День (Сложно)
+COOP_NIGHT_HARD=Вместе: Ночь (Сложно)
+COOP_POOL_HARD=Вместе: Бассейн (Сложно)
+COOP_ROOF_HARD=Вместе: Крыша (Сложно)
+UNABLE_TO_SAVE_TITLE=Не удалось сохранить
+UNABLE_TO_SAVE_BODY=Не хватает места. Освободите место и попробуйте ещё раз.
+NEW_MODES_UNLOCKED_TITLE=Открыты новые режимы!
+NEW_MODES_UNLOCKED_DESC=Открыт режим "Приключение+"!\nБудет сложнее, особенно с "помощью" Дейва...\n\nОткрыт режим "Покойся с Миром"!\nМозг у вас один, так что первое же поражение станет последним!
+NEW_CLOUDY_DAY_UNLOCKED=Открыты уровни Облачного Дня!\n\nСажайте с умом и держитесь, пока не придут дожди!
+NEW_MODE_UNLOCKED_TITLE=Открыт новый режим!
+NEW_LIMBOLEVEL_UNLOCKED=Открыты уровни Лимбо!\n\nОни лежали под замком с 2009 года: Большие Дяди не хотели, чтобы вы это видели!
+ACHIEVEMENTS_TITLE_SONY=ТРОФЕИ
+NEW_MULTIPLAYER_UNLOCKED=Открыты режимы "Против" и "Вместе"!\n\nПопробуйте!
+COOP_MODE_PLEASE_CONNECT=Подключите два геймпада, чтобы играть вместе.
+INVALID_NAME_TITLE=Неверное имя
+INVALID_NAME_DESC=Такое имя использовать нельзя.
+USER_LOADING_ERROR_TITLE=Ошибка данных
+USER_LOADING_ERROR_DESC=Не удаётся сохранить или загрузить данные: профиль повреждён.
+P1_CONTROLLER_DISCONNECTED=Геймпад игрока 1 отключён.
+SONY_BUTTON_SYSTEM_SETTING_NOTICE_PS4=<sprite=0> Кнопка подтверждения в игре может отличаться от настроек системы.
+NEW_ACHIEVEMENT_EARNED=Новое достижение!
+OPTIONS_CONFIRM_SUBHEADER=Сохранить эти изменения?\n\nВозврат через {time} сек.
+SWITCH_GAME_NAME=Plants vs. Zombies: Replanted for Nintendo Switch™
+SWITCH2_GAME_NAME=Plants vs. Zombies: Replanted for Nintendo Switch™ 2
+GAME_NAME=Plants vs. Zombies™: Replanted
+DISCOVER_CHINA_BUTTON=Открой Китай!
+DISCOVER_CHINA_BUTTON#0=<sprite=3> Открой Китай!
+DISCOVER_CHINA_WIN=Вы триумфально отбили атаку зомби... опять!
+TAP_UI_RESUME_CREDITS=Коснитесь, чтобы продолжить титры.\n\nИх можно посмотреть и позже: в опциях главного меню.
+TROPHY_SET=Набор трофеев Plants vs. Zombies™: Replanted.
+PROMPT_UI_SCROLL=<sprite=16> Листать
+HELP_RIP_02=...а ещё вам даётся всего одна случайная газонокосилка.
+PROMPT_UI_FEED_STINKY_CTRL=<sprite=19> Покормить Улитку
+PROMPT_UI_WAKE_STINKY_CTRL=<sprite=19> Разбудить Улитку
+LINK_EA_ACCOUNT_BUTTON=Привязать EA
+HALF_SPEED=Вдвое медленнее
+PROMPT_UI_SELECT_PACKET=<sprite=0> Взять пакет
+VIEW_ROOF=Показать крышу
+HIDE_ROOF=Скрыть крышу
+HIDE_LAWN=Скрыть газон
+SCREENSHAKE=Тряска экрана
+HARDMODE=Сложнее?
+REPLANTED_ZOMBIESKILLED=Больше всего убитых зомби
+REPLANTED_LEADERBOARD_ENDLESS=Самое долгое Выживание: бесконечная серия
